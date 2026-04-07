@@ -13,5 +13,11 @@ This repository contains sample API automation tests using Postman and RestAssur
 - Status code verification
 - Schema validation
 
+## Sample API Test (Postman / RestAssured)
+Includes API validation for:
+- GET /users
+- POST /login
+- Response validation and status checks
+
 ## Author
 Naga Keerthi
